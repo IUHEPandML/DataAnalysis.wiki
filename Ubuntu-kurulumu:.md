@@ -1,0 +1,1 @@
+detaylarini buraya yazabilirsiniz.
