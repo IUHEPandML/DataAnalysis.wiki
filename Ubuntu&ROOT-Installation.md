@@ -1,5 +1,5 @@
 
-**Ubuntu Installation **
+**Ubuntu Installation**
 
 **ROOT Installation**
 
