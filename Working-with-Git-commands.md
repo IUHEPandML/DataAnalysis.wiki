@@ -28,3 +28,5 @@ if you want to change your version, you need to choose version from git log and 
 
  ![image](https://static.javatpoint.com/tutorial/git/images/git-head-output4.png)
 
+Useful Links:
+* [how-to-undo-almost-anything-with-git](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/)
