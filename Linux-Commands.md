@@ -78,7 +78,7 @@ Unix shell or Linux commands are essential tools for interacting with your syste
 
 Operators are used to manipulate data and files in Unix/Linux.
 
-```
+
 * `>` : Redirects the output of a command to a file, overwriting the existing content.
   
   ```sh
