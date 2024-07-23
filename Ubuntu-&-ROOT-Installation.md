@@ -92,6 +92,10 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
      source ./bin/thisroot.sh
      ```
   7. Verify the installation by running a simple ROOT script.
+* For mac: 
+
+* For windows:
+
 
 
 ### Errors we encountered and their solutions
@@ -100,4 +104,4 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
 ```sh
 zsh: command not found: root
 ```
-solved by: https://stackoverflow.com/questions/18428374/in-mac-always-getting-zsh-command-not-found
+it was solved by: [Command not found error](https://stackoverflow.com/questions/18428374/in-mac-always-getting-zsh-command-not-found).
