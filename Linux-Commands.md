@@ -10,6 +10,7 @@ Common unix shell / linux commands:
 * wc 
 * sort -n
 * head -n
+
 Operators: 
 	* '>' 
 	* '|' 
