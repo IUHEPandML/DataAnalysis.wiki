@@ -90,4 +90,4 @@ Operators are used to manipulate data and files in Unix/Linux.
   ```sh
   command1 | command2
   ```
-```
+
