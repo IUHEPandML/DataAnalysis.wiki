@@ -5,7 +5,7 @@ You have two options to install Ubuntu on your Windows computer:
 1. **Install a Virtual Environment**: Use software like VirtualBox or VMware.
 2. **Dual Boot**: Split your hard disk and install Ubuntu on the second partition.
 
-#### Ubuntu Installation
+#### - Ubuntu Installation
 
 * **Windows**:
 
@@ -19,7 +19,7 @@ You have two options to install Ubuntu on your Windows computer:
   2. Create a bootable USB drive using software like Etcher.
   3. Boot from the USB drive and follow the installation instructions.
 
-#### Virtual Machine Installation
+#### - Virtual Machine Installation
 
 * **VirtualBox**:
 
@@ -43,13 +43,13 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
 
 * [ROOT Installation Guide](https://root.cern/install/)
 
-#### Windows
+#### - Windows
 
   1. Download the appropriate ROOT version for Windows from the [official website](https://root.cern/install/).
   2. Follow the step-by-step installation instructions provided in the guide.
   3. Verify the installation by running a simple ROOT script.
 
-#### Mac
+#### - Mac
 
   
   1. Download the appropriate ROOT version for Mac from the [official website](https://root.cern/install/).
@@ -57,7 +57,7 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
   3. Verify the installation by running a simple ROOT script.
  
 
-#### Linux
+#### - Linux
 
   1. Open a terminal.
   2. Install the necessary dependencies:
@@ -100,7 +100,7 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
 
 
 ### Errors we encountered and their solutions
-#### For Mac
+#### - For Mac
 * Issue 1:
 ```sh
 zsh: command not found: root
