@@ -2,7 +2,6 @@
 
 Unix shell or Linux commands are essential tools for interacting with your system's operating system. Here are some basic commands to get you started:
 
-```
 * `ls` : Lists the files and directories in the current directory.
   
   ```sh
