@@ -93,6 +93,7 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
      ```
   7. Verify the installation by running a simple ROOT script.
 * For mac: 
+![This is a successful installation](https://github.com/user-attachments/assets/336e2c3d-72f5-45aa-a4c2-b63035f6e7d1)
 
 * For windows:
 
