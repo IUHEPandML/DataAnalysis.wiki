@@ -12,5 +12,5 @@ If you are a newcomer, you can get started by following the items given below:
 
 Below you can find the useful links/tutorials:
 
-* [Linux Commands](https://github.com/IUHEPandML/DataAnalysis/wiki/%C3%B6r)
+* [Linux Commands](https://github.com/IUHEPandML/DataAnalysis/wiki/Linux-Commands)
 * ROOT: For installation, check [Ubuntu&ROOT Installation](https://github.com/IUHEPandML/DataAnalysis/wiki/Ubuntu&ROOT-Installation)page.
