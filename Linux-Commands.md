@@ -1,5 +1,5 @@
 Common unix shell / linux commands: 
-* ls	
+* ls: 
 * pwd 	
 * cd 	
 * cat	
