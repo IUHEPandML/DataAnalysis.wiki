@@ -72,7 +72,7 @@ Unix shell or Linux commands are essential tools for interacting with your syste
   ```sh
   head -n 10 filename
   ```
-```
+
 
 ### Operators
 
