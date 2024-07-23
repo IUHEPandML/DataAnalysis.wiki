@@ -12,4 +12,4 @@ Common unix shell / linux commands:
 * head -n
 Operators: 
 	* '>' 
-	* | 
+	* '|' 
