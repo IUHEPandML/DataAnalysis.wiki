@@ -11,5 +11,5 @@ Common unix shell / linux commands:
 * sort -n
 * head -n
 Operators: 
-	* /> 
+	* '>' 
 	* | 
