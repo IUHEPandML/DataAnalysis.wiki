@@ -1,4 +1,4 @@
-# Getting Started With Us
+## Getting Started With Us
 
 Welcome to our group where we focus on high energy physics studies and machine learning applications. 
 
