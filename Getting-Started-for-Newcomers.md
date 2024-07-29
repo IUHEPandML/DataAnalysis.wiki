@@ -10,6 +10,6 @@ If you are a newcomer, you can get started by following the items given below:
 
 *  [Install ROOT & Ubuntu](https://github.com/IUHEPandML/DataAnalysis/wiki/Ubuntu-&-ROOT-Installation), to the related machine.
 
-*  Practice with ROOT.
+*  Practice with [ROOT](https://github.com/ibeuler/HEP_BASICS/tree/main).
 
 
