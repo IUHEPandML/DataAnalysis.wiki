@@ -13,7 +13,23 @@ git config --global user.email "YOUR_EMAIL"
 1. Create a new repository from the GitHub web page of your account.
 
 ### Set Up SSH Keys
-To authorize GitHub, it is recommended that you set up SSH keys on your PC and add them to your GitHub account. Please see the SSH keys subtitle below for instructions.
+To authorize GitHub, it is recommended that you set up SSH keys on your PC and add them to your GitHub account. 
+```bash
+ssh-keygen -t ed25519 -C "YOUR_EMAIL"
+```
+To connect to host github.com the following is usually used
+```bash
+ssh -T git@github.com
+```
+If you had some issues or timeout errors it is may be due to the related wifi connection try to change the wifi connection, if still or no other internet source available try the following commands: 
+```bash
+ssh -vT git@github.com
+ssh -T -p 443 git@ssh.github.com
+```
+
+
+
+Please see the SSH keys subtitle below for instructions.
 
 ### Initialize a New Repository Locally and Push to GitHub
 After setting up your SSH key as explained, follow the steps below to commit the changes and push them to GitHub:
