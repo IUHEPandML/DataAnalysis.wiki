@@ -55,19 +55,16 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
   2. Install the necessary dependencies:
      ```sh
      sudo apt-get update
-     sudo apt-get install -y dpkg-dev cmake g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev
-     sudo apt-get install -y python libssl-dev
-     sudo apt-get install -y gfortran libpcre3-dev
-     sudo apt-get install -y xlibmesa-glu-dev libglew1.5-dev libftgl-dev
-     sudo apt-get install -y libmysqlclient-dev libfftw3-dev cfitsio-dev
-     sudo apt-get install -y graphviz-dev libavahi-compat-libdnssd-dev
-     sudo apt-get install -y libldap2-dev python-dev libxml2-dev libkrb5-dev
-     sudo apt-get install -y libgsl0-dev libqt4-dev
+     sudo apt-get upgrade
+     sudo apt-get install dpkg-dev cmake g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev
+     sudo apt-get install python3 libssl-dev
      ```
   3. Download the ROOT source:
      ```sh
-     git clone https://github.com/root-project/root.git root_src
-     cd root_src
+     sudo apt install git
+     cd ~
+     git clone https://github.com/root-project/root.git
+     cd root
      ```
   4. Create a build directory:
      ```sh
@@ -76,12 +73,16 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
      ```
   5. Configure and build ROOT:
      ```sh
-     cmake ../root_src
-     cmake --build . -- -j4
+     mkdir build
+     cd build
+     cmake .. -DCMAKE_INSTALL_PREFIX=~/root_install
+     cmake --build .
+     cmake --install .
      ```
   6. Set up the environment:
      ```sh
-     source ./bin/thisroot.sh
+     echo 'source ~/root_install/bin/thisroot.sh' >> ~/.bashrc
+     source ~/.bashrc
      ```
   7. Verify the installation by running a simple ROOT script.
 * For mac: 
