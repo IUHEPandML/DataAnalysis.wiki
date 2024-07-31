@@ -98,3 +98,5 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
 zsh: command not found: root
 ```
 it was solved by: [Command not found error](https://stackoverflow.com/questions/18428374/in-mac-always-getting-zsh-command-not-found).
+#### -Cloning ROOT Repository Error
+Cloning the ROOT repository from GitHub may fail if you are connected to a shared network, such as eduroam. If you encounter this issue, disconnect from the shared network and try again using a different, non-shared network.
