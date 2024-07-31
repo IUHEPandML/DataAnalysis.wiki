@@ -10,7 +10,7 @@ If you are a newcomer, you can get started by following the items given below:
 
 *  [Install ROOT & Ubuntu](https://github.com/IUHEPandML/DataAnalysis/wiki/Ubuntu-&-ROOT-Installation), to the related machine.
 
-*  Practice with [UPROOT, CMSOpenData](https://github.com/ibeuler/HEP_BASICS/tree/main).
-*  Practice [ROOT]().
+*  Practice with [UPROOT, CMS Open Data](https://github.com/ibeuler/hsf-training-scikit-hep-webpage) examples on Uproot_Basics_NB.ipynb & Open_Data_Basics_NB.ipynb.
+*  Practice [ROOT](https://github.com/IUHEPandML/DataAnalysis/wiki/ROOT-Basics).
 
 
