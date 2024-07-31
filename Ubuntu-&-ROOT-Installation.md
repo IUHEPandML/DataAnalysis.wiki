@@ -54,10 +54,10 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
   1. Open a terminal.
   2. Install the necessary dependencies:
      ```sh
-     sudo apt-get update
-     sudo apt-get upgrade
-     sudo apt-get install dpkg-dev cmake g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev
-     sudo apt-get install python3 libssl-dev
+     sudo apt update
+     sudo apt upgrade
+     sudo apt install dpkg-dev cmake g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev
+     sudo apt install python3 libssl-dev
      ```
   3. Download the ROOT source:
      ```sh
