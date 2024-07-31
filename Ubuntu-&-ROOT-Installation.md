@@ -89,7 +89,7 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
 ![This is a successful installation](https://github.com/user-attachments/assets/336e2c3d-72f5-45aa-a4c2-b63035f6e7d1)
 
 * For windows:
-
+![image](https://github.com/user-attachments/assets/9294814a-af78-461f-abfb-7c4f2b70aa74)
 
 ### Errors we encountered and their solutions
 #### - For Mac
