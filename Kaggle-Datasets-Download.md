@@ -1,20 +1,59 @@
-# **How can download any data from Kaggle website from command line in terminal?**
+### How to Download Data from Kaggle Using the Command Line
 
- ### Note : If you haven't downloaded Kaggle CLI before, start from step 4 first after doing that go back to step 1
+**Note:** If you haven't installed the Kaggle CLI yet, start from Step 4. After completing that step, return to Step 1.
 
-**1.**  Requires a Kaggle account, if you do not have an account, you can create a new account from this link -> https://www.kaggle.com/#
+**1.** **Create a Kaggle Account**
 
-**2.**  After entering your profile, go to the 'account' tab in the sorted options and create a new API Token, below is the image to help:
-<img width="1012" alt="Ekran Resmi 2023-03-06 11 15 0055" src="https://user-images.githubusercontent.com/93939758/223054471-33b0f48e-d2e0-49be-9a01-0109574fe062.png">
+   If you don’t already have a Kaggle account, you’ll need to create one. Sign up at [Kaggle’s website](https://www.kaggle.com/#).
 
-**3.**  After doing this, a file called **kaggle.json** with the username and user key is downloaded. Copy this file to the directory where you want to download your dataset. 
-* Go to Kaggle and copy the API link of the dataset you want to download, below is the image to help:
-<img width="479" alt="Ekran Resmi 2023-03-06 11 01 0017" src="https://user-images.githubusercontent.com/93939758/223051744-bbf7267d-7e24-4a55-a523-acf601f104fe.png">
+**2.** **Generate a Kaggle API Token**
 
-**4.**  Now copy this link to terminal. After doing this, the dataset will start downloading. In order to use the 'kaggle' command required for this process, the following settings must be made before starting the download:
+   - Log in to your Kaggle account.
+   - Go to the **'Account'** tab in your profile settings.
+   - Under the **'API'** section, click **'Create New API Token'**.
+   - This will download a file named **`kaggle.json`**. This file contains your API credentials.
 
-       1. Run this line in terminal by typing ' pip install kaggle '
+   ![Create API Token](https://user-images.githubusercontent.com/93939758/223054471-33b0f48e-d2e0-49be-9a01-0109574fe062.png)
 
-# If you ran it correctly, you should have downloaded the package that will enable you to use the kaggle command.
+**3.** **Place the `kaggle.json` File**
 
-* _`In summary, using the kaggle command, we created the API Token from the kaggle website and obtained a kaggle.json file and moved this file to the directory where we want to download the dataset. Then we were able to download the dataset by copying the API link of the dataset to the terminal. In order not to mess things up, you can create a new file with the mkdir command and perform the operations here.`_
+   - Move the **`kaggle.json`** file to the directory where you want to download your dataset. This is typically your home directory or a specific project folder.
+
+**4.** **Install the Kaggle CLI**
+
+   Open your terminal and run the following command to install the Kaggle CLI:
+
+   ```bash
+   pip install kaggle
+   ```
+
+   This command installs the Kaggle CLI, allowing you to use the `kaggle` command.
+
+**5.** **Find the Dataset API Link**
+
+   - Go to Kaggle and navigate to the dataset you want to download.
+   - Find the **API** link for the dataset, usually located on the dataset’s page. This link is needed to download the dataset.
+
+   ![Find API Link](https://user-images.githubusercontent.com/93939758/223051744-bbf7267d-7e24-4a55-a523-acf601f104fe.png)
+
+**6.** **Download the Dataset**
+
+   Use the `kaggle` command to download the dataset. In your terminal, run:
+
+   ```bash
+   kaggle datasets download -d <dataset-owner/dataset-name>
+   ```
+
+   Replace `<dataset-owner/dataset-name>` with the appropriate dataset identifier you copied from the Kaggle API link.
+
+**Summary**
+
+To download a dataset from Kaggle using the command line:
+
+1. **Create** a Kaggle account and **generate** an API token.
+2. **Place** the `kaggle.json` file in your desired directory.
+3. **Install** the Kaggle CLI using `pip`.
+4. **Find** the dataset’s API link on Kaggle.
+5. **Download** the dataset using the `kaggle` command.
+
+For better organization, consider creating a new directory using the `mkdir` command and performing all operations within this directory to keep things tidy.
