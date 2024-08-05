@@ -65,3 +65,6 @@ git blame <file>              # Show who made changes to each line of a file and
 
 Useful Links:
 * [how-to-undo-almost-anything-with-git](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/)
+
+## Also See
+[<kbd> <br>Setting Github<br> </kbd>][GITHUBSETTING]
