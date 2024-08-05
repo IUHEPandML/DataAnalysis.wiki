@@ -14,7 +14,7 @@ ROOT is widely used in particle physics for tasks ranging from data acquisition 
 
 ## Getting Familiar
 
-After [installing ROOT](https://github.com/IUHEPandML/DataAnalysis/wiki/Ubuntu-&-ROOT-Installation) we can continue practice with the basics.
+After [`installing ROOT`](https://github.com/IUHEPandML/DataAnalysis/wiki/Ubuntu-&-ROOT-Installation) we can continue practice with the basics.
 
-We recommend to watch this [CERN ROOT Tutorials](https://www.youtube.com/watch?v=KPz-dNjdx40&list=PLLybgCU6QCGWLdDO4ZDaB0kLrO3maeYAe&index=1) playlist from the channel Physics Matter on youtube
+We recommend to watch this [`CERN ROOT Tutorials`](https://www.youtube.com/watch?v=KPz-dNjdx40&list=PLLybgCU6QCGWLdDO4ZDaB0kLrO3maeYAe&index=1) playlist from the channel Physics Matter on youtube
 
