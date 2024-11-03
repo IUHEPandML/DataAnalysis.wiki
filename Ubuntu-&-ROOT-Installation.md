@@ -51,6 +51,9 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
 
 #### - Linux
 
+  1. Download the appropriate ROOT version for Linux from the [official website](https://root.cern/install/).
+  2. Follow the step-by-step installation instructions provided in the guide.
+  3. Verify the installation by running a simple ROOT script.
  
 
 * For mac: 
