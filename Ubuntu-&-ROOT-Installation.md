@@ -51,40 +51,8 @@ For installing ROOT, follow the instructions provided on the official CERN ROOT 
 
 #### - Linux
 
-  1. Open a terminal.
-  2. Install the necessary dependencies:
-     ```sh
-     sudo apt update
-     sudo apt upgrade
-     sudo apt install dpkg-dev cmake g++ gcc binutils libx11-dev libxpm-dev libxft-dev libxext-dev
-     sudo apt install python3 libssl-dev
-     ```
-  3. Download the ROOT source:
-     ```sh
-     sudo apt install git
-     cd ~
-     git clone https://github.com/root-project/root.git
-     cd root
-     ```
-  4. Create a build directory:
-     ```sh
-     mkdir root_build
-     cd root_build
-     ```
-  5. Configure and build ROOT:
-     ```sh
-     mkdir build
-     cd build
-     cmake .. -DCMAKE_INSTALL_PREFIX=~/root_install
-     cmake --build .
-     cmake --install .
-     ```
-  6. Set up the environment:
-     ```sh
-     echo 'source ~/root_install/bin/thisroot.sh' >> ~/.bashrc
-     source ~/.bashrc
-     ```
-  7. Verify the installation by running a simple ROOT script.
+ 
+
 * For mac: 
 ![This is a successful installation](https://github.com/user-attachments/assets/336e2c3d-72f5-45aa-a4c2-b63035f6e7d1)
 
