@@ -65,7 +65,7 @@ Open Firefox, go to;
 
 Click on **“View Certificates”** and import your **myCertificate.p12** file under the **“Your Certificates” tab**, then
 
-Go to the **“Authorities” tab** and import **CERN Grid Certification Authority Certificate and CERN Grid Certification Authority Certificate1 **here,
+Go to the **“Authorities” tab** and import **CERN Grid Certification Authority Certificate and CERN Grid Certification Authority Certificate1** here,
 
  
 After clicking OK, close and restart Firefox.
@@ -97,7 +97,7 @@ Open a new terminal and log in to lxplus using:
 ```ssh username@lxplus.cern.ch```
 
 
-**Create a new directory named .globus with mkdir and enter it using cd**
+Create a new directory named **.globus** with ```mkdir``` and enter it using ```cd```
 
 
 Open another terminal (**without lxplus login**), go to the directory where your certificate is located. You will transfer your downloaded certificate (the one with .p12 extension) to lxplus using the following command:
@@ -116,7 +116,7 @@ While in the .globus directory, run the following command (you are now on lxplus
      openssl pkcs12 -in myCert.p12 -clcerts -nokeys -out $HOME/.globus/usercert.pem
 
 
-Enter your certificate password.Then run this command:
+Enter your certificate password. Then run this command:
 
      openssl pkcs12 -in myCert.p12 -nocerts -out $HOME/.globus/userkey.pem
 
