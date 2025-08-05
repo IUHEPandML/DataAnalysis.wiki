@@ -63,7 +63,7 @@ Open Firefox, go to;
 
 **Settings -> Privacy & Security -> Certificates section,**
 
-Click on **“View Certificates”** and import your **myCertificate.p12 **file under the **“Your Certificates” tab**, then
+Click on **“View Certificates”** and import your **myCertificate.p12** file under the **“Your Certificates” tab**, then
 
 Go to the **“Authorities” tab** and import **CERN Grid Certification Authority Certificate and CERN Grid Certification Authority Certificate1 **here,
 
