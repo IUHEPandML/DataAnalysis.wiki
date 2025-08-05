@@ -9,8 +9,6 @@ You may be asked to enter information such as your first name, last name, and em
 You will be required to create a password → Do not forget this password, because you will use it to open files such as .p12 or .pem.
 
 Open a new terminal and create a directory named .globus using mkdir, then go into this directory and type the following commands in order:
-
-RUN THESE COMMANDS:
  
 openssl pkcs12 -in mycert.p12 -clcerts -nokeys -out usercert.pem
 
