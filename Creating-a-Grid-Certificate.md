@@ -10,10 +10,15 @@ You will be required to create a password → Do not forget this password, becau
 
 Open a new terminal and create a directory named .globus using mkdir, then go into this directory and type the following commands in order:
 
+
 openssl pkcs12 -in mycert.p12 -clcerts -nokeys -out usercert.pem
+
 openssl pkcs12 -in mycert.p12 -nocerts -out userkey.pem
+
 chmod 400 userkey.pem
+
 chmod 444 usercert.pem
+
 
 When finished, two text files named userkey.pem and usercert.pem will have been created inside the .globus directory.
 
