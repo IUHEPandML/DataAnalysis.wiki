@@ -35,7 +35,7 @@ When finished, two text files named **userkey.pem** and **usercert.pem** will ha
 
 Go to this page: 
     
-     https://cafiles.cern.ch/cafiles/certificates/Grid.aspx 
+https://cafiles.cern.ch/cafiles/certificates/Grid.aspx 
 
 and then;
 
@@ -45,7 +45,8 @@ When the "Downloading Certificate" message appears, click Ok.
 
 [CERN Root Certification Authority 2 Certificate]
 
-    https://cafiles.cern.ch/cafiles/certificates/CERN%20Root%20Certification%20Authority%202.crt
+
+https://cafiles.cern.ch/cafiles/certificates/CERN%20Root%20Certification%20Authority%202.crt
 
 
 Click on the following links to install the CERN Grid Certification Authority certificate(s) in Mozilla Firefox.
@@ -53,7 +54,8 @@ When the **"Downloading Certificate"** message appears, make sure to select all 
 
 [CERN Grid Certification Authority (1) Certificate]
 
-    https://cafiles.cern.ch/cafiles/certificates/CERN%20Grid%20Certification%20Authority(1).crt
+
+https://cafiles.cern.ch/cafiles/certificates/CERN%20Grid%20Certification%20Authority(1).crt
 
 By this stage, you should have 3 certificates. You need to import these certificates into your browser. I used Firefox.
 
@@ -71,7 +73,8 @@ After clicking OK, close and restart Firefox.
 ***
 
 If you have successfully imported your certificate into your browser, the page should open when you click this link:
-     https://cmsweb.cern.ch/das/ 
+
+https://cmsweb.cern.ch/das/ 
 
 
 For ```voms-proxy-init -voms cms``` to work properly, you must visit the following website:
@@ -79,7 +82,7 @@ For ```voms-proxy-init -voms cms``` to work properly, you must visit the followi
 
 Then go to the AUP section and follow the instructions at:
 
-     https://cms-auth.cern.ch/
+https://cms-auth.cern.ch/
 
 
 You must accept the usage policy there.
