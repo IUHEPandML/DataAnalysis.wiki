@@ -10,7 +10,7 @@ You will be required to create a password → Do not forget this password, becau
 
 Open a new terminal and create a directory named .globus using mkdir, then go into this directory and type the following commands in order:
 
-
+RUN THESE COMMANDS: 
 openssl pkcs12 -in mycert.p12 -clcerts -nokeys -out usercert.pem
 
 openssl pkcs12 -in mycert.p12 -nocerts -out userkey.pem
