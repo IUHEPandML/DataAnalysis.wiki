@@ -17,12 +17,14 @@ chmod 444 usercert.pem
 
 When finished, two text files named userkey.pem and usercert.pem will have been created inside the .globus directory.
 
-Go to this page: https://cafiles.cern.ch/cafiles/certificates/Grid.aspx and thenİ;
+Go to this page: https://cafiles.cern.ch/cafiles/certificates/Grid.aspx and then;
 
-Click on the following links to install the CERN Root Certification Authority 2 certificate(s) in Mozilla Firefox. When the "Downloading Certificate" message appears, click Ok. 
+Click on the following links to install the CERN Root Certification Authority 2 certificate(s) in Mozilla Firefox. 
+When the "Downloading Certificate" message appears, click Ok. 
     • [CERN Root Certification Authority 2 Certificate](https://cafiles.cern.ch/cafiles/certificates/CERN%20Root%20Certification%20Authority%202.crt) 
 
-Click on the following links to install the CERN Grid Certification Authority certificate(s) in Mozilla Firefox. When the "Downloading Certificate" message appears, make sure to select all the options "trust this CA to identify websites", "trust this CA to identify mail users" and "trust this CA to identify software developers". 
+Click on the following links to install the CERN Grid Certification Authority certificate(s) in Mozilla Firefox.
+When the "Downloading Certificate" message appears, make sure to select all the options "trust this CA to identify websites", "trust this CA to identify mail users" and "trust this CA to identify software developers". 
     • [CERN Grid Certification Authority (1) Certificate](https://cafiles.cern.ch/cafiles/certificates/CERN%20Grid%20Certification%20Authority(1).crt) 
 By this stage, you should have 3 certificates. You need to import these certificates into your browser. I used Firefox.
     • Open Firefox, go to Settings -> Privacy & Security -> Certificates section,
