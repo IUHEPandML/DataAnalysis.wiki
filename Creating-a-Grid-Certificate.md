@@ -62,24 +62,24 @@ Then switch back to the terminal where you are logged in to lxplus. Your certifi
 openssl pkcs12 -in myCert.p12 -clcerts -nokeys -out $HOME/.globus/usercert.pem
 Enter your certificate password.
 
-    • Then run this command:
-openssl pkcs12 -in myCert.p12 -nocerts -out $HOME/.globus/userkey.pem
+    • Then run this command:openssl pkcs12 -in myCert.p12 -nocerts -out $HOME/.globus/userkey.pem
+
 It will ask for a password 3 times (your certificate password).
 
-    • Run the command:
-chmod go-rw $HOME/.globus/userkey.pem
+    • Run the command:chmod go-rw $HOME/.globus/userkey.pem
+
 Then type ls. You should now see 3 files in the .globus directory:
 myCertificate.p12, userkey.pem, and usercert.pem
 
     • Use the cd command to exit the current directory and return to your home directory.
 
-    • Run the command:
-grid-proxy-init -debug -verify
+    • Run the command:grid-proxy-init -debug -verify
+
 Enter your certificate password. In the end, it should say:
 Proxy verify OK!
 
-    • Run the command:
-voms-proxy-init -voms cms
+    • Run the command:voms-proxy-init -voms cms
+
 Enter your certificate password — this is the part needed for the VO (Virtual Organization).
 
     • After running the voms-proxy-init -voms cms command, you should see the following message if everything was successful:
