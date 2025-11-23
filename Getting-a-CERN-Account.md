@@ -47,3 +47,27 @@ Follow these instructions to acquire a CERN user account:
 2. **Submit Identification Document:**
    - Contact "service-desk@cern.ch" and they will provide you with a Ticket No.
    - For security reasons, they will ask you to upload an identification document (Passport preferred, but ID is also acceptable) to the Cernbox using the following link: [Cernbox Upload](https://cernbox.cern.ch/s/uCp7qjrZqyAbmeq).
+
+
+
+**CERN Security Awareness**
+---
+Phishing attempts targeting CERN accounts remain a common security threat.
+Attackers may send emails that redirect users to fake CERN SSO pages under the pretext of password resets or account verification.
+
+Please pay attention to the following points:
+
+Not every email claiming to be from CERN is legitimate.
+
+Always verify the sender’s address before clicking any link in an email.
+
+CERN SSO login pages are always hosted under the ***cern.ch*** domain. Any other domain (e.g. *.fr, *.com, .net) is likely to be fraudulent.
+
+If a password-reset or account-verification request looks suspicious, stop, think, and do not click (also report).
+
+If you have clicked a suspicious link, your device and **CERN** may be at risk even if you did not enter your password; in this and similar situations, please contact CERN Computer Security without delay.
+
+For CERN’s official information and examples of malicious SSO pages:
+
+➡️ **Official CERN Malicious SSO Information:**  
+https://security.web.cern.ch/malicious_sso.shtml
