@@ -155,6 +155,118 @@ Let's verify the installation by running the standard `B1` example.
 **Success! Geant4 is now fully operational on Apple Silicon.**
 
 
-
 * ## Apple Silicon M4
 
+**Target System:** macOS (Intel/Apple Silicon)
+**Geant4 Version:** 11.2.1
+**Interface:** Qt5 (Preferred for stability)
+This guide will help you install Geant4 step-by-step with a working GUI (Qt5) and
+the necessary datasets.
+---
+### 1. Prerequisites & System Cleanup
+Before starting the installation, we must ensure that the build tools and
+dependencies are installed correctly.
+**A) Install Xcode Command Line Tools:**
+Required for the compiler infrastructure.
+```bash
+xcode-select --install
+```
+**B) Install CMake and Qt5 via Homebrew:**
+We prefer Qt5 as it is the most stable interface library for this version of Geant4.
+```bash
+brew update
+brew install cmake qt@5
+```
+---
+### 2. Directory Setup
+We will create a clean workspace to keep source files and build outputs organized.
+**A) Create the Work Directory:**
+```bash
+mkdir ~/geant4_calisma
+cd ~/geant4_calisma
+```
+**B) Download and Extract Source Code:**
+We are pulling version 11.2.1 from the CERN servers.
+```bash
+curl -L -O [https://geant4-data.web.cern.ch/releases/geant4-v11.2.1.tar.gz](https://
+geant4-data.web.cern.ch/releases/geant4-v11.2.1.tar.gz)
+tar -xzvf geant4-v11.2.1.tar.gz
+```
+**C) Prepare the Build Directory:**
+```bash
+mkdir geant4-build
+cd geant4-build
+```
+---
+### 3. CMake Configuration
+This step configures Geant4 according to your system and links it with the
+necessary libraries (Qt5, ZLIB).
+Copy and paste the following command block into your terminal:
+```bash
+cmake -DCMAKE_INSTALL_PREFIX=~/geant4_calisma/geant4-install \
+-DGEANT4_INSTALL_DATA=ON \
+-DGEANT4_USE_QT=ON \
+-DGEANT4_USE_SYSTEM_ZLIB=ON \
+-DCMAKE_PREFIX_PATH=$(brew --prefix qt@5) \
+../geant4-v11.2.1
+```
+*Note: The -DGEANT4_USE_SYSTEM_ZLIB=ON flag prevents the "fdopen" error
+commonly found on macOS.*
+---
+### 4. Critical Bug Fix
+A typo in the g4tools library within Geant4 v11.2.1 prevents compilation.
+Run the following command to fix the code (This automatically corrects the word
+m_barnch to m_branch):
+```bash
+sed -i '' 's/m_barnch/m_branch/g' ~/geant4_calisma/geant4-v11.2.1/source/
+externals/g4tools/include/tools/wroot/columns.icc
+```
+---
+### 5. Compilation and Installation
+If the configuration finished without errors, we can now compile and install the
+code.
+**A) Compile the Code:**
+(Uses 4 cores to speed up the process)
+```bash
+make -j4
+```
+**B) Install the Files:**
+```bash
+make install
+```
+---
+### 6. Environment Setup
+We need to introduce the source file to your terminal so it recognizes Geant4
+commands.
+**A) Add to Zsh Configuration:**
+This command ensures that Geant4 settings are loaded automatically every time
+you open a terminal.
+```bash
+echo 'source ~/geant4_calisma/geant4-install/bin/geant4.sh' >> ~/.zshrc
+```
+**B) Refresh the Terminal:**
+```bash
+source ~/.zshrc
+```
+---
+### 7. Verification (Test: Example B1)
+Let's test the success of the installation with the standard B1 example.
+**A) Go to the Example Directory:**
+```bash
+cd $(find ~/geant4_calisma/geant4-install -type d -name "B1" -print -quit)
+```
+**B) Compile the Example:**
+```bash
+mkdir build
+cd build
+cmake ..
+make
+```
+**C) Start the Simulation:**
+```bash
+./exampleB1
+```
+**Expected Result:**
+A GUI window displaying a blue detector should open. Once the window is open,
+you can visualize particle tracks by typing /run/beamOn 10 into the command
+line at the bottom.
