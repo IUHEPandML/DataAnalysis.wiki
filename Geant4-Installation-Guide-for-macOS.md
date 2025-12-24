@@ -19,7 +19,7 @@ This guide provides a step-by-step procedure to install Geant4 with a working GU
 
 ---
 
-## 1. Prerequisites & System Cleanup
+* **1. Prerequisites & System Cleanup**
 Before installing Geant4, we must ensure the development tools are correctly linked and dependencies are installed.
 
 1.  **Reset Command Line Tools:**
@@ -39,7 +39,7 @@ Before installing Geant4, we must ensure the development tools are correctly lin
 
 ---
 
-## 2. Directory Setup
+* **2. Directory Setup:**
 Create a clean workspace in your home directory to keep source and build files organized.
 
 1.  **Create Folders:**
@@ -64,7 +64,7 @@ Create a clean workspace in your home directory to keep source and build files o
 
 ---
 
-## 3. Configuration (CMake)
+* **3. Configuration (CMake):**
 This is the critical step where we link the correct SDK and Qt version.
 
 1.  **Enter Build Directory:**
@@ -93,7 +93,7 @@ This is the critical step where we link the correct SDK and Qt version.
 
 ---
 
-## 4. Compilation and Installation
+* **4. Compilation and Installation:**
 Once CMake finishes configuration successfully:
 
 1.  **Compile the Code:**
@@ -109,7 +109,7 @@ Once CMake finishes configuration successfully:
 
 ---
 
-## 5. Environment Setup
+* **5. Environment Setup:**
 To run Geant4 from any terminal window, you must source the setup script.
 
 1.  **Add to Zsh Configuration:**
@@ -125,7 +125,7 @@ To run Geant4 from any terminal window, you must source the setup script.
 
 ---
 
-## 6. Verification (Testing the GUI)
+* **6. Verification (Testing the GUI):**
 Let's verify the installation by running the standard `B1` example.
 
 1.  **Prepare the Example:**
@@ -156,7 +156,5 @@ Let's verify the installation by running the standard `B1` example.
 
 
 
-
-
-* **Apple Silicon M4**
+* ## Apple Silicon M4
 
