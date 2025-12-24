@@ -10,3 +10,4 @@ You can download the latest source code from the CERN official website:
 Please select your processor type from the sidebar to see specific installation instructions:
 * **Apple Silicon M1 / M2 / M3**
 * **Apple Silicon M4**
+
