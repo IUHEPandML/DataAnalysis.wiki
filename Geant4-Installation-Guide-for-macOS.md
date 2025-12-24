@@ -157,9 +157,9 @@ Let's verify the installation by running the standard `B1` example.
 
 * ## Apple Silicon M4
 
-**Target System:** macOS (Intel/Apple Silicon)
-**Geant4 Version:** 11.2.1
-**Interface:** Qt5 (Preferred for stability)
+* **Target System:** macOS (Intel/Apple Silicon)
+* **Geant4 Version:** 11.2.1
+* **Interface:** Qt5 (Preferred for stability)
 This guide will help you install Geant4 step-by-step with a working GUI (Qt5) and
 the necessary datasets.
 ---
@@ -210,8 +210,8 @@ cmake -DCMAKE_INSTALL_PREFIX=~/geant4_calisma/geant4-install \
 -DCMAKE_PREFIX_PATH=$(brew --prefix qt@5) \
 ../geant4-v11.2.1
 ```
-*Note: The -DGEANT4_USE_SYSTEM_ZLIB=ON flag prevents the "fdopen" error
-commonly found on macOS.*
+* **Note: The -DGEANT4_USE_SYSTEM_ZLIB=ON flag prevents the "fdopen" error
+commonly found on macOS.
 ---
 * **4. Critical Bug Fix
 A typo in the g4tools library within Geant4 v11.2.1 prevents compilation.
