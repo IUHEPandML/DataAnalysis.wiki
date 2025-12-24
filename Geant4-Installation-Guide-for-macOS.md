@@ -166,6 +166,7 @@ the necessary datasets.
 * **1. Prerequisites & System Cleanup**
 Before starting the installation, we must ensure that the build tools and
 dependencies are installed correctly.
+
 **A) Install Xcode Command Line Tools:**
 Required for the compiler infrastructure.
 ```bash
@@ -180,6 +181,7 @@ brew install cmake qt@5
 ---
 * **2. Directory Setup**
 We will create a clean workspace to keep source files and build outputs organized.
+
 **A) Create the Work Directory:**
 ```bash
 mkdir ~/geant4_calisma
@@ -225,6 +227,7 @@ externals/g4tools/include/tools/wroot/columns.icc
 * **5. Compilation and Installation**
 If the configuration finished without errors, we can now compile and install the
 code.
+
 **A) Compile the Code:**
 (Uses 4 cores to speed up the process)
 ```bash
@@ -238,6 +241,7 @@ make install
 * **6. Environment Setup**
 We need to introduce the source file to your terminal so it recognizes Geant4
 commands.
+
 **A) Add to Zsh Configuration:**
 This command ensures that Geant4 settings are loaded automatically every time
 you open a terminal.
@@ -251,6 +255,7 @@ source ~/.zshrc
 ---
 * **7. Verification (Test: Example B1)**
 Let's test the success of the installation with the standard B1 example.
+
 **A) Go to the Example Directory:**
 ```bash
 cd $(find ~/geant4_calisma/geant4-install -type d -name "B1" -print -quit)
