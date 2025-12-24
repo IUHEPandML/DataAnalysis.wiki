@@ -163,7 +163,7 @@ Let's verify the installation by running the standard `B1` example.
 This guide will help you install Geant4 step-by-step with a working GUI (Qt5) and
 the necessary datasets.
 ---
-* **1. Prerequisites & System Cleanup
+* **1. Prerequisites & System Cleanup**
 Before starting the installation, we must ensure that the build tools and
 dependencies are installed correctly.
 **A) Install Xcode Command Line Tools:**
@@ -178,7 +178,7 @@ brew update
 brew install cmake qt@5
 ```
 ---
-* **2. Directory Setup
+* **2. Directory Setup**
 We will create a clean workspace to keep source files and build outputs organized.
 **A) Create the Work Directory:**
 ```bash
@@ -198,7 +198,7 @@ mkdir geant4-build
 cd geant4-build
 ```
 ---
-* **3. CMake Configuration
+* **3. CMake Configuration**
 This step configures Geant4 according to your system and links it with the
 necessary libraries (Qt5, ZLIB).
 Copy and paste the following command block into your terminal:
@@ -213,7 +213,7 @@ cmake -DCMAKE_INSTALL_PREFIX=~/geant4_calisma/geant4-install \
 * **Note: The -DGEANT4_USE_SYSTEM_ZLIB=ON flag prevents the "fdopen" error
 commonly found on macOS.
 ---
-* **4. Critical Bug Fix
+* **4. Critical Bug Fix**
 A typo in the g4tools library within Geant4 v11.2.1 prevents compilation.
 Run the following command to fix the code (This automatically corrects the word
 m_barnch to m_branch):
@@ -222,7 +222,7 @@ sed -i '' 's/m_barnch/m_branch/g' ~/geant4_calisma/geant4-v11.2.1/source/
 externals/g4tools/include/tools/wroot/columns.icc
 ```
 ---
-* **5. Compilation and Installation
+* **5. Compilation and Installation**
 If the configuration finished without errors, we can now compile and install the
 code.
 **A) Compile the Code:**
@@ -235,7 +235,7 @@ make -j4
 make install
 ```
 ---
-* **6. Environment Setup
+* **6. Environment Setup**
 We need to introduce the source file to your terminal so it recognizes Geant4
 commands.
 **A) Add to Zsh Configuration:**
@@ -249,7 +249,7 @@ echo 'source ~/geant4_calisma/geant4-install/bin/geant4.sh' >> ~/.zshrc
 source ~/.zshrc
 ```
 ---
-* **7. Verification (Test: Example B1)
+* **7. Verification (Test: Example B1)**
 Let's test the success of the installation with the standard B1 example.
 **A) Go to the Example Directory:**
 ```bash
