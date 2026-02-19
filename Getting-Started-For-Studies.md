@@ -26,15 +26,15 @@ Even more examples: (https://root.cern/doc/master/group__tutorial__hist.html)
 
 _Histograms:_
 
-- Read a 1-D histogram from a [ROOT](https://root.cern/doc/master/namespaceROOT.html) File and draw it:  [h1ReadAndDraw.C](https://root.cern/doc/master/h1ReadAndDraw_8C.html)
-- Fill a 1-D histogram from a parametric function:  [fillrandom.C](https://root.cern/doc/master/fillrandom_8C.html)
-- Changing the Range on the X-Axis of a Histogram: [ZoomHistogram.C](https://root.cern/doc/master/ZoomHistogram_8C.html)
+- Read a 1-D histogram from a [ROOT](https://root.cern/doc/master/namespaceROOT.html) File and draw it:  [h1ReadAndDraw.C](https://root.cern/doc/master/hist015__TH1__read__and__draw_8C.html)
+- Fill a 1-D histogram from a parametric function:  [hist001__TH1__fillrandom_8.C](https://root.cern/doc/master/hist001__TH1__fillrandom_8C.html)
+- Changing the Range on the X-Axis of a Histogram: [hist008__TH1__zoom_8.C](https://root.cern/doc/master/hist008__TH1__zoom_8C.html)
 
 _Graph:_
 
-- Draw a simple graph:   [graph.C](https://root.cern/doc/master/graph_8C.html)
-- Draw a graph with error bars :   [gerrors.C](https://root.cern/doc/master/gerrors_8C.html)
-- Draw two graphs with error bars :    [gerrors2.C](https://root.cern/doc/master/gerrors2_8C.html)
+- Draw a simple graph:   [gr001__simple_8.C](https://root.cern/doc/master/gr001__simple_8C.html)
+- Draw a graph with error bars :   [gr002__errors_8.C](https://root.cern/doc/master/gr002__errors_8C.html)
+- Draw two graphs with error bars :    [gr003__errors2_8.C](https://root.cern/doc/master/gr003__errors2_8C.html)
 
 Try to understand the examples line by line. Please attempt to change the part of the code, print them out, and try to understand the concepts.
 
