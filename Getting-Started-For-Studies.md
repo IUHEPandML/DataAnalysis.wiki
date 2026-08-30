@@ -38,7 +38,7 @@ _Graph:_
 
 Try to understand the examples line by line. Please attempt to change the part of the code, print them out, and try to understand the concepts.
 
-**_Tree Structures- Exercise with Particle Physics Data:_**
+_Tree Structures- Exercise with Particle Physics Data:_
 
 After building a solid background on graph and histogram structures, you can check the Tree structures. Check how one can read a tree structure. Afterwards, you can practice what you have learned by using a ROOT file from open data, and draw histograms of the physical parameters.
 
