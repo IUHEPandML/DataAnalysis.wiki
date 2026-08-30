@@ -38,7 +38,7 @@ _Graph:_
 
 Try to understand the examples line by line. Please attempt to change the part of the code, print them out, and try to understand the concepts.
 
-**_A little bit advanced level:_**
+**_Tree Structures- Exercise with Particle Physics Data:_**
 
 After building a solid background on graph and histogram structures, you can check the Tree structures. Check how one can read a tree structure. Afterwards, you can practice what you have learned by using a ROOT file from open data, and draw histograms of the physical parameters.
 
@@ -46,9 +46,13 @@ In the next step, go to the following CMS Open data page, [https://opendata.cern
 
 If you open the file with ROOT, you will see the physical parameters that are stored in the file. Plot parameters like JetPt, Jeteta and jetMult by looping over events.
 
+**_A little bit advanced level:_**
+
+Once you became familiar with the tree structures, you can work on understanding the data analysis in particle physics. For this, you can use the following exercise to calculate the invariant mass of two muons, to apply cuts, and to understand the weighting and some statistical concepts: https://github.com/cms-opendata-education/cms-jupyter-materials-english/tree/master.
+
 **_Advanced Level:_**
 
-For those who have obtained the solid background, and wants to understand the details od an analysis, you can check the following ttbar cross section measurement tutorial: [https://ippog.org/ippog_resource_database/cms-hep-tutorial](https://ippog.org/ippog_resource_database/cms-hep-tutorial). There are documentations and explanations at the end of the page. 
+For those who have obtained the solid background, and want to understand the details of an analysis, you can check the following ttbar cross section measurement tutorial: [https://ippog.org/ippog_resource_database/cms-hep-tutorial](https://ippog.org/ippog_resource_database/cms-hep-tutorial). There are documentations and explanations at the end of the page. 
 
 
 **_General Resources:_**
